@@ -1,16 +1,132 @@
 ---
-
 ---
 
 <html lang="en">
 	<head>
 		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/png" href="/logo.png" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<meta name="description" content="Scarlet Foundry — building modern web experiences." />
+		<title>Scarlet Foundry</title>
+		<meta property="og:title" content="Scarlet Foundry" />
+		<meta property="og:description" content="Building modern web experiences." />
+		<meta property="og:image" content="/logo.png" />
+		<meta name="twitter:card" content="summary" />
+		<style>
+			:root { 
+				color-scheme: light dark; 
+				--sf-scarlet: #e11d48; /* primary scarlet */
+				--sf-scarlet-600: #be123c;
+				--sf-ink: #0b0b0f;
+				--sf-ink-2: #111118;
+				--sf-text: #e8e8ea;
+				--sf-muted: #a3a3a9;
+				--sf-card: #151523cc;
+				--sf-border: #2a2a3a;
+				--radius: 14px;
+			}
+			html, body { height: 100%; }
+			body { 
+				font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; 
+				margin: 0; color: var(--sf-text); background: radial-gradient(1200px 600px at 10% -10%, rgba(225,29,72,.25), transparent 60%), radial-gradient(1000px 500px at 110% 10%, rgba(225,29,72,.15), transparent 60%), linear-gradient(180deg, #0b0b0f 0%, #111118 100%); 
+			}
+			a { color: inherit; }
+			header { position: sticky; top: 0; backdrop-filter: saturate(140%) blur(8px); background-color: rgba(17,17,24,.6); border-bottom: 1px solid var(--sf-border); }
+			.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+			.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .9rem 0; }
+			.brand { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; }
+			.brand img { height: 32px; width: auto; border-radius: 8px; }
+			.brand strong { font-weight: 700; letter-spacing: .2px; }
+			nav a { text-decoration: none; color: var(--sf-muted); margin-left: 1rem; }
+			nav a:hover { color: #fff; }
+			.hero { padding: 96px 0 64px; text-align: center; }
+			.kicker { color: var(--sf-scarlet); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; }
+			h1 { font-size: clamp(2rem, 1.2rem + 3vw, 3rem); margin: .5rem auto .75rem; line-height: 1.1; max-width: 20ch; }
+			.sub { color: var(--sf-muted); font-size: 1.05rem; max-width: 65ch; margin: 0 auto 1.5rem; line-height: 1.65; }
+			.ctas { display: flex; align-items: center; justify-content: center; gap: .8rem; flex-wrap: wrap; }
+			.button { display: inline-flex; gap: .5rem; align-items: center; padding: .7rem 1rem; border-radius: 12px; text-decoration: none; border: 1px solid var(--sf-border); }
+			.button.primary { background: linear-gradient(180deg, var(--sf-scarlet), var(--sf-scarlet-600)); color: #fff; border-color: transparent; box-shadow: 0 10px 30px rgba(225,29,72,.25); }
+			.button.secondary { background: rgba(21,21,35,.7); color: #fff; }
+			.grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; margin: 28px auto 0; max-width: 1100px; padding: 0 20px 72px; }
+			@media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+			.card { background: var(--sf-card); border: 1px solid var(--sf-border); border-radius: var(--radius); padding: 18px 18px 20px; }
+			.card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+			.card p { margin: 0; color: var(--sf-muted); line-height: 1.6; }
+			footer { border-top: 1px solid var(--sf-border); padding: 18px 0; color: var(--sf-muted); }
+			.footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+		</style>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<header>
+			<div class="container header-inner">
+				<a class="brand" href="/" aria-label="Scarlet Foundry home">
+					<img src="/logo.png" alt="Scarlet Foundry" />
+					<strong>Scarlet Foundry</strong>
+				</a>
+				<nav>
+					<a href="https://github.com/ScarletFoundry" target="_blank" rel="noopener noreferrer">GitHub</a>
+				</nav>
+			</div>
+		</header>
+		<main>
+			<section class="hero container">
+				<div class="kicker">Scarlet Foundry</div>
+				<h1>Forging Worlds, One Line at a Time.</h1>
+				<p class="sub">Welcome to Scarlet Foundry! We're building open-source creative tools to empower writers and make the writing process more engaging.</p>
+				<div class="ctas">
+					<a class="button primary" href="https://github.com/ScarletFoundry" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+					<a class="button secondary" href="#features">Explore features</a>
+				</div>
+			</section>
+			<section id="features" class="grid">
+				<article class="card">
+					<h3>About Us</h3>
+					<p>Scarlet Foundry is the creative outlet for Jacqualine Patravee (Scar/Scarlet), an Indo-Thai developer and writer based in Bangkok. We're passionate about leveraging AI to assist writers. Our mission is to democratize creativity by providing writers with free and accessible AI-powered tools that spark inspiration.</p>
+				</article>
+				<article class="card">
+					<h3>What We're Building</h3>
+					<p>We're focused on developing tools to help writers:</p>
+					<ul>
+						<li>Brainstorm ideas</li>
+						<li>Overcome writer's block</li>
+						<li>Craft compelling narratives</li>
+					</ul>
+				</article>
+				<article class="card">
+					<h3>Projects (Under Development)</h3>
+					<p><strong>Veridia</strong>: An AI-powered writing assistant designed to help writers at every stage of the writing process. Veridia helps you unlock your creative potential. <em>(More details coming soon!)</em></p>
+					<p><strong>The Starborn Saga</strong>: A new writing project and the first test for Veridia. The first sequel is on the way and will be published later this year.</p>
+				</article>
+			</section>
+			<section class="grid" aria-label="Get Involved and Technologies">
+				<article class="card">
+					<h3>Get Involved</h3>
+					<p>We're looking for contributors to help us build and improve Veridia! If you're interested in:</p>
+					<ul>
+						<li><strong>AI/ML Development</strong>: Contributing to the AI algorithms and models.</li>
+						<li><strong>Frontend Development</strong>: Building intuitive and user-friendly interfaces.</li>
+						<li><strong>Writing/Storytelling</strong>: Providing feedback on generated content.</li>
+						<li><strong>Testing & Feedback</strong>: Helping us identify bugs and improve the user experience.</li>
+					</ul>
+				</article>
+				<article class="card">
+					<h3>Technologies We're Using</h3>
+					<ul>
+						<li>Python (TensorFlow, PyTorch, Transformers)</li>
+						<li>JavaScript/TypeScript</li>
+						<li>Go or Rust</li>
+						<li>Docker</li>
+						<li>Amazon Web Services (AWS) and Google Cloud Platform (GCP)</li>
+					</ul>
+				</article>
+			</section>
+		</main>
+		<footer>
+			<div class="container footer-inner">
+				<span>© {new Date().getFullYear()} Scarlet Foundry</span>
+				<span><a href="https://github.com/ScarletFoundry" target="_blank" rel="noopener noreferrer">github.com/ScarletFoundry</a></span>
+			</div>
+		</footer>
 	</body>
 </html>

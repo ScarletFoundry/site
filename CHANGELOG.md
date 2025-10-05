@@ -9,4 +9,11 @@ The format is based on Keep a Changelog and this project adheres to Semantic Ver
 - Added root monorepo scaffolding: `package.json` with Bun workspaces.
 - Added `.gitignore` for common Node/Bun artifacts.
 - Added `README.md` describing structure and scripts.
+- Scaffolded Astro app at repository root using Minimal template.
+- Configured Astro for Cloudflare Workers in `astro.config.mjs` using `@astrojs/cloudflare` adapter.
+- Added `wrangler.toml` for Astro root app with route `foundry.scarletnine.dev/*`.
+- Updated `.gitignore` to align with Astro project defaults.
+- Fixed `wrangler.toml` route by adding `custom_domain = true` to satisfy Cloudflare validation.
+- Implemented initial "About Scarlet Foundry" homepage in `src/pages/index.astro` with header/footer, favicon, and link to GitHub org.
+- Redesigned homepage with a Scarlet-themed hero, CTAs, and features grid in `src/pages/index.astro`.
 
