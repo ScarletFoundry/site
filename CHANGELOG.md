@@ -19,4 +19,7 @@ The format is based on Keep a Changelog and this project adheres to Semantic Ver
 - Added `src/pages/about.astro` About page and linked it in header navigation.
 - Improved SEO on home and about pages: canonical, robots, theme-color, Open Graph/Twitter, and JSON-LD Organization schema.
 - Simplified homepage features section to three concise cards focused on writing workflows.
+- Added sitemap integration in `astro.config.mjs` (requires installing `@astrojs/sitemap`).
+- Created `public/robots.txt` and `public/site.webmanifest`.
+- Wired full favicon set and default social image references (`/favicon.png`, `/apple-touch-icon.png`, `/og.png`).
 

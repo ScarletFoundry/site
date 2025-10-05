@@ -6,13 +6,15 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "deploy": "wrangler deploy"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^12.6.9",
     "astro": "^5.14.1"
   },
   "devDependencies": {
+    "@astrojs/sitemap": "^3.6.0",
     "wrangler": "^4.42.0"
   }
 }
