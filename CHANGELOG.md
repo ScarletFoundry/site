@@ -17,4 +17,6 @@ The format is based on Keep a Changelog and this project adheres to Semantic Ver
 - Implemented initial "About Scarlet Foundry" homepage in `src/pages/index.astro` with header/footer, favicon, and link to GitHub org.
 - Redesigned homepage with a Scarlet-themed hero, CTAs, and features grid in `src/pages/index.astro`.
 - Added `src/pages/about.astro` About page and linked it in header navigation.
+- Improved SEO on home and about pages: canonical, robots, theme-color, Open Graph/Twitter, and JSON-LD Organization schema.
+- Simplified homepage features section to three concise cards focused on writing workflows.
 
