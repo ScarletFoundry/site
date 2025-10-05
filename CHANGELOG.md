@@ -16,4 +16,5 @@ The format is based on Keep a Changelog and this project adheres to Semantic Ver
 - Fixed `wrangler.toml` route by adding `custom_domain = true` to satisfy Cloudflare validation.
 - Implemented initial "About Scarlet Foundry" homepage in `src/pages/index.astro` with header/footer, favicon, and link to GitHub org.
 - Redesigned homepage with a Scarlet-themed hero, CTAs, and features grid in `src/pages/index.astro`.
+- Added `src/pages/about.astro` About page and linked it in header navigation.
 
