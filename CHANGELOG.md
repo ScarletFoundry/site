@@ -22,4 +22,7 @@ The format is based on Keep a Changelog and this project adheres to Semantic Ver
 - Added sitemap integration in `astro.config.mjs` (requires installing `@astrojs/sitemap`).
 - Created `public/robots.txt` and `public/site.webmanifest`.
 - Wired full favicon set and default social image references (`/favicon.png`, `/apple-touch-icon.png`, `/og.png`).
+- Added `deploy` script in `package.json` to run `wrangler deploy`.
+- Updated `wrangler.toml` `main` to `./dist/_worker.js/index.js` to match Cloudflare adapter output.
+- Enabled `compatibility_flags = ["nodejs_compat"]` in `wrangler.toml` to support Node built-ins during deploy.
 

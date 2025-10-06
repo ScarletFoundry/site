@@ -1,14 +1,15 @@
 name = "scarlet-foundry-site"
-main = "./.cloudflare/worker.mjs"
+main = "./dist/_worker.js/index.js"
 compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
 
-# Route for the Astro site at the root domain
+# Route for the Astro site at the custom domain (no wildcard allowed)
 routes = [
-  { pattern = "foundry.scarletnine.dev/*", custom_domain = true }
+  { pattern = "foundry.scarletnine.dev", custom_domain = true }
 ]
 
 # Local KV binding for sessions used by @astrojs/cloudflare
 [[kv_namespaces]]
 binding = "SESSION"
-id = "dev-session"
-preview_id = "dev-session"
+id = "351fb2b1bcd34556915cd8d6affaab6a"
+preview_id = "351fb2b1bcd34556915cd8d6affaab6a"
